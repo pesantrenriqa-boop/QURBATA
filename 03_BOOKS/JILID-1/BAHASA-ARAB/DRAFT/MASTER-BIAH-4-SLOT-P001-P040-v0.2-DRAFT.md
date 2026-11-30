@@ -5,11 +5,11 @@ Keputusan pemilik: tiga slot kanan atas berurutan pembukaan, instruksi Tartil, r
 | Halaman | Atas 1 pembukaan | Atas 2 instruksi | Atas 3 respons guru | Bawah respons murid | Target baru |
 |---|---|---|---|---|---|---|
 | P001 | السَّلَامُ عَلَيْكُمْ | رَدِّدُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | السَّلَامُ عَلَيْكُمْ |
-| P002 | صَبَاحُ الْخَيْرِ | اُنْظُرُوا | جَيِّدٌ | صَبَاحُ النُّورِ | وَعَلَيْكُمُ السَّلَامُ |
-| P003 | بِسْمِ اللَّهِ | اِسْمَعُوا | مُمْتَازٌ | نَعَمْ | بِسْمِ اللَّهِ |
-| P004 | اِجْلِسُوا | قَارِنُوا | صَحِيحٌ | حَاضِرٌ | اِجْلِسُوا |
-| P005 | هَيَّا | اِنْتَبِهُوا | مَا شَاءَ اللَّهُ | فَهِمْتُ | اِسْمَعُوا |
-| P006 | مَرْحَبًا | أَعِيدُوا | جَيِّدٌ جِدًّا | مَرْحَبًا بِكَ | اُنْظُرُوا |
+| P002 | السَّلَامُ عَلَيْكُمْ | اُنْظُرُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | وَعَلَيْكُمُ السَّلَامُ |
+| P003 | السَّلَامُ عَلَيْكُمْ | اِسْمَعُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | بِسْمِ اللَّهِ |
+| P004 | اِجْلِسُوا | قَارِنُوا | جَيِّدٌ | حَاضِرٌ | اِجْلِسُوا |
+| P005 | اِجْلِسُوا | اِنْتَبِهُوا | جَيِّدٌ | حَاضِرٌ | اِسْمَعُوا |
+| P006 | اِجْلِسُوا | أَعِيدُوا | جَيِّدٌ | حَاضِرٌ | اُنْظُرُوا |
 P001 tiga ungkapan selain salam berstatus PAPARAN. P002: salam REPEAT, instruksi dan apresiasi PAPARAN berulang, jawaban salam INTRODUCE. P003: basmalah INTRODUCE, jawaban salam REPEAT (guru mengucapkan salam secara lisan sebelum basmalah), instruksi dan apresiasi PAPARAN berulang. P004: basmalah REPEAT, instruksi duduk INTRODUCE, apresiasi dan respons murid PAPARAN berulang; murid duduk sebagai respons tindakan, نَعَمْ sebagai konfirmasi. P007–P040 belum diisi dalam register ini. نَعَمْ untuk pertanyaan ya/tidak, bukan jawaban salam. Tartil, Akhlak, Tahfidz, layout dan FROZEN tidak diubah.
 
 ## Klarifikasi pemilik — aturan terbaru
@@ -40,3 +40,6 @@ Status ALIGNED-DRAFT, menggantikan seluruh catatan pilihan panel sebelumnya. Aud
 
 ## Keputusan pemilik terbaru — siklus pengulangan terbatas
 Menggantikan aturan anti-duplikasi mutlak panel dan target 160 ungkapan unik. Setiap ungkapan boleh muncul pada maksimal tiga halaman berturut-turut sejak kemunculan pertama, lintas seluruh kategori slot. Setelah siklus ditutup, ungkapan tidak boleh kembali pada panel halaman berikutnya. Siklus boleh lebih pendek; tidak wajib serentak antar-slot. Instruksi wajib sesuai materi Tartil aktual. Normalisasi harakat, spasi, tanda baca dan alif untuk audit; pengulangan lisan dan target resmi FROZEN tetap berlaku. Inventaris P001–P006 yang sudah ada belum direvisi menurut siklus baru; perlu penataan ulang sebelum P007. Tidak mengubah FROZEN.
+
+## Penataan siklus P001–P006 — ALIGNED-DRAFT
+Menggantikan seluruh pilihan panel dan status audit terdahulu. P001–003: salam, jawaban salam, apresiasi tetap; instruksi berturut-turut menirukan ب ت ث, melihat ء/أ, menyimak ج ح خ. P004–006: duduk, apresiasi baik, konfirmasi hadir/siap tetap; instruksi membandingkan د/ذ dan ر/ز, memperhatikan س/ش, mengulang ص ض. Audit: 24 slot, 12 ungkapan unik, tidak ada siklus melebihi tiga halaman atau kemunculan kembali setelah jeda. Semua ungkapan P001–006 ditutup setelah P006. Target FROZEN tetap diajarkan lisan pada halaman resmi, termasuk basmalah P003; panel bukan daftar target penguasaan. Belum disahkan cetak.
