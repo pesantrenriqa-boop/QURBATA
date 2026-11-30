@@ -1,0 +1,8 @@
+# Master aturan dan inventaris Bi’ah Jilid 1 — v0.2 DRAFT
+Keputusan pemilik: tiga slot kanan atas berurutan pembukaan, instruksi Tartil, respons guru; slot bawah respons murid. Output chat per halaman hanya Arab berharakat, tanpa arti, dengan tombol lanjut. Acuan target: standards/Panduan-Biah-Arabiyah-QURBATA-Jilid-1-8-FROZEN-v3.md dan books/jilid-1/Master-Panduan-Guru-QJ1-v3.1-DRAFT.md. Maksimal satu target baru, lainnya paparan atau pengulangan. Dokumen ini mengoreksi urutan slot pada DRAFT P001 sebelumnya; tidak mengubah FROZEN.
+
+## Inventaris aktual
+| Halaman | Atas 1 pembukaan | Atas 2 instruksi | Atas 3 respons guru | Bawah respons murid | Target baru |
+|---|---|---|---|---|---|---|
+| P001 | السَّلَامُ عَلَيْكُمْ | اِسْمَعُوا | أَحْسَنْتُمْ | نَعَمْ | السَّلَامُ عَلَيْكُمْ |
+P001 tiga ungkapan selain salam berstatus PAPARAN. P002–P040 belum diisi dalam register ini. نَعَمْ untuk pertanyaan ya/tidak, bukan jawaban salam. Tartil, Akhlak, Tahfidz, layout dan FROZEN tidak diubah.
