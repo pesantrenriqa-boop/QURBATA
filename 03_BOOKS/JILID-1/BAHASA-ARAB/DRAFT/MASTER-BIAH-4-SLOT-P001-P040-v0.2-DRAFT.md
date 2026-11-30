@@ -12,3 +12,6 @@ P001 tiga ungkapan selain salam berstatus PAPARAN. P002: salam REPEAT, instruksi
 
 ## Klarifikasi pemilik — aturan terbaru
 Slot atas 1: pembukaan, sapaan dan pengondisian siswa (termasuk duduk dan kesiapan). Slot atas 2: instruksi/pertanyaan yang spesifik terhadap materi Tartil aktual halaman, misalnya identifikasi huruf, mencari bacaan, memperhatikan contoh; wajib membaca data halaman aktual sebelum mengisi. Slot atas 3: respons guru terhadap bacaan/jawaban murid, apresiasi atau koreksi. Slot bawah: respons murid yang relevan dengan interaksi. P001–P004 berstatus NEEDS_ALIGNMENT terhadap aturan baru, jangan dianggap final. Jika jadwal target FROZEN tidak cocok dengan kategori, catat konflik dan jangan mengubah FROZEN diam-diam. Tidak mengubah materi Tartil atau komponen lain.
+
+## Progresi kesulitan bahasa — klarifikasi pemilik
+Mulai sangat sederhana, mudah ditiru dan sering digunakan. Pedoman DRAFT: P001–010 satu kata dan ungkapan rutin; P011–020 dua kata; P021–030 dua sampai tiga kata; P031–040 kalimat pendek. Bukan batas mutlak untuk salam dan ungkapan rutin atau target resmi FROZEN. Ulangi ungkapan sebelumnya, gunakan demonstrasi, jangan memaksakan kosakata baru setiap slot. Pertanyaan dan respons harus sesuai materi aktual. Tidak mengubah FROZEN.
