@@ -5,14 +5,14 @@ Keputusan pemilik: tiga slot kanan atas berurutan pembukaan, instruksi Tartil, r
 | Halaman | Atas 1 pembukaan | Atas 2 instruksi | Atas 3 respons guru | Bawah respons murid | Target baru |
 |---|---|---|---|---|---|---|
 | P001 | السَّلَامُ عَلَيْكُمْ | رَدِّدُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | السَّلَامُ عَلَيْكُمْ |
-| P002 | السَّلَامُ عَلَيْكُمْ | اُنْظُرُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | وَعَلَيْكُمُ السَّلَامُ |
-| P003 | السَّلَامُ عَلَيْكُمْ | اِسْمَعُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | بِسْمِ اللَّهِ |
-| P004 | اِجْلِسُوا | قَارِنُوا | جَيِّدٌ | حَاضِرٌ | اِجْلِسُوا |
-| P005 | اِجْلِسُوا | اِنْتَبِهُوا | جَيِّدٌ | حَاضِرٌ | اِسْمَعُوا |
-| P006 | اِجْلِسُوا | أَعِيدُوا | جَيِّدٌ | حَاضِرٌ | اُنْظُرُوا |
-| P007 | بِسْمِ اللَّهِ | تَمَهَّلُوا | مُمْتَازٌ | نَعَمْ | رَدِّدُوا |
+| P002 | السَّلَامُ عَلَيْكُمْ | رَدِّدُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | وَعَلَيْكُمُ السَّلَامُ |
+| P003 | السَّلَامُ عَلَيْكُمْ | رَدِّدُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | بِسْمِ اللَّهِ |
+| P004 | اِجْلِسُوا | اُنْظُرُوا | جَيِّدٌ | حَاضِرٌ | اِجْلِسُوا |
+| P005 | اِجْلِسُوا | اُنْظُرُوا | جَيِّدٌ | حَاضِرٌ | اِسْمَعُوا |
+| P006 | اِجْلِسُوا | اُنْظُرُوا | جَيِّدٌ | حَاضِرٌ | اُنْظُرُوا |
+| P007 | بِسْمِ اللَّهِ | اِقْرَؤُوا | مُمْتَازٌ | نَعَمْ | رَدِّدُوا |
 | P008 | بِسْمِ اللَّهِ | اِقْرَؤُوا | مُمْتَازٌ | نَعَمْ | اِقْرَؤُوا |
-| P009 | بِسْمِ اللَّهِ | مَيِّزُوا | مُمْتَازٌ | نَعَمْ | أَحْسَنْتُمْ |
+| P009 | بِسْمِ اللَّهِ | اِقْرَؤُوا | مُمْتَازٌ | نَعَمْ | أَحْسَنْتُمْ |
 P001 tiga ungkapan selain salam berstatus PAPARAN. P002: salam REPEAT, instruksi dan apresiasi PAPARAN berulang, jawaban salam INTRODUCE. P003: basmalah INTRODUCE, jawaban salam REPEAT (guru mengucapkan salam secara lisan sebelum basmalah), instruksi dan apresiasi PAPARAN berulang. P004: basmalah REPEAT, instruksi duduk INTRODUCE, apresiasi dan respons murid PAPARAN berulang; murid duduk sebagai respons tindakan, نَعَمْ sebagai konfirmasi. P010–P040 belum diisi dalam register ini. نَعَمْ untuk pertanyaan ya/tidak, bukan jawaban salam. Tartil, Akhlak, Tahfidz, layout dan FROZEN tidak diubah.
 
 ## Klarifikasi pemilik — aturan terbaru
@@ -49,3 +49,6 @@ Menggantikan seluruh pilihan panel dan status audit terdahulu. P001–003: salam
 
 ## Siklus 3 P007–P009 — ALIGNED-DRAFT
 Pembukaan basmalah, apresiasi ممتاز dan respons نعم (jawaban pertanyaan kesiapan lisan) tetap tiga halaman. P007 تمهلوا: baca طَ ظَ dengan tenang dan tepat tanpa memanjangkan fathah; P008 اقرأوا: baca عَ غَ dengan makhraj tepat; P009 ميزوا: bedakan فَ قَ melalui jumlah titik dan bunyi. Sumber books/jilid-1/pages/QJ1-P007.md, QJ1-P008.md, QJ1-P009.md. Target FROZEN P007 رددوا dan P009 أحسنتم tetap dilaksanakan lisan, P008 اقرأوا juga pada panel. Audit 36 slot, 18 ungkapan unik, nol pelanggaran siklus. Tutup enam ungkapan siklus 3 setelah P009. Belum disahkan cetak.
+
+## Keputusan pemilik terbaru — siklus serentak empat slot
+Keempat slot termasuk instruksi guru wajib identik selama tiga halaman berturut-turut, lalu diganti seluruhnya. P001–003 رَدِّدُوا untuk talqin keluarga ba, hamzah dan jim; P004–006 اُنْظُرُوا untuk diskriminasi titik keluarga dal-ra, sin dan shad; P007–009 اِقْرَؤُوا untuk latihan keluarga tha, ain dan fa-qaf. Revisi ini menggantikan variasi instruksi sebelumnya. Ungkapan yang dihapus dari panel DRAFT tidak dihitung sebagai kemunculan aktif. Target FROZEN tetap lisan sesuai jadwal. P040 merupakan sisa satu halaman, perlu keputusan tersendiri. Panel belum disahkan cetak.
