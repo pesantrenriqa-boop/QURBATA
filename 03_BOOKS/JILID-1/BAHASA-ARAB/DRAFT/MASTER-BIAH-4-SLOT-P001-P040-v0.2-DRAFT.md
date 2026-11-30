@@ -13,9 +13,9 @@ Keputusan pemilik: tiga slot kanan atas berurutan pembukaan, instruksi Tartil, r
 | P007 | بِسْمِ اللَّهِ | اِقْرَؤُوا | مُمْتَازٌ | نَعَمْ | رَدِّدُوا |
 | P008 | بِسْمِ اللَّهِ | اِقْرَؤُوا | مُمْتَازٌ | نَعَمْ | اِقْرَؤُوا |
 | P009 | بِسْمِ اللَّهِ | اِقْرَؤُوا | مُمْتَازٌ | نَعَمْ | أَحْسَنْتُمْ |
-| P010 | هَيَّا | اِفْتَحُوا الْكِتَابَ | مَا شَاءَ اللَّهُ | فَهِمْتُ | Review P001–009 |
-| P011 | هَيَّا | اِفْتَحُوا الْكِتَابَ | مَا شَاءَ اللَّهُ | فَهِمْتُ | اِفْتَحُوا الْكِتَابَ |
-| P012 | هَيَّا | اِفْتَحُوا الْكِتَابَ | مَا شَاءَ اللَّهُ | فَهِمْتُ | أَغْلِقُوا الْكِتَابَ |
+| P010 | هَيَّا | اِفْتَحُوا الْكِتَابَ | مَا شَاءَ اللَّهُ | حَسَنًا | Review P001–009 |
+| P011 | هَيَّا | اِفْتَحُوا الْكِتَابَ | مَا شَاءَ اللَّهُ | حَسَنًا | اِفْتَحُوا الْكِتَابَ |
+| P012 | هَيَّا | اِفْتَحُوا الْكِتَابَ | مَا شَاءَ اللَّهُ | حَسَنًا | أَغْلِقُوا الْكِتَابَ |
 P001 tiga ungkapan selain salam berstatus PAPARAN. P002: salam REPEAT, instruksi dan apresiasi PAPARAN berulang, jawaban salam INTRODUCE. P003: basmalah INTRODUCE, jawaban salam REPEAT (guru mengucapkan salam secara lisan sebelum basmalah), instruksi dan apresiasi PAPARAN berulang. P004: basmalah REPEAT, instruksi duduk INTRODUCE, apresiasi dan respons murid PAPARAN berulang; murid duduk sebagai respons tindakan, نَعَمْ sebagai konfirmasi. P013–P040 belum diisi dalam register ini. نَعَمْ untuk pertanyaan ya/tidak, bukan jawaban salam. Tartil, Akhlak, Tahfidz, layout dan FROZEN tidak diubah.
 
 ## Klarifikasi pemilik — aturan terbaru
@@ -58,3 +58,6 @@ Keempat slot termasuk instruksi guru wajib identik selama tiga halaman berturut-
 
 ## Siklus 4 P010–P012 — ALIGNED-DRAFT
 Empat slot identik: هَيَّا، اِفْتَحُوا الْكِتَابَ، مَا شَاءَ اللَّهُ، فَهِمْتُ. Instruksi membuka buku sebelum evaluasi Fathah I P010 (tanpa memberi contoh jawaban), latihan كَ لَ P011 dan مَ نَ P012. Apresiasi setelah evaluasi selesai, tidak memberi petunjuk saat tes; respons فهمت setelah konfirmasi pemahaman instruksi secara lisan. Target FROZEN P010 review, P011 membuka buku, P012 menutup buku tetap lisan. P010 paparan instruksi baru bukan target penguasaan atau materi Tartil baru. Sumber QJ1-P010–P012 pada books/jilid-1/pages. Audit 48 slot, 16 ungkapan unik, semua tepat tiga halaman, nol pelanggaran. Panel belum disahkan cetak; batas tampilan peserta dalam sumber halaman masih memerlukan keputusan editorial.
+
+## Koreksi pemilik siklus 4
+Respons murid P010–P012 diganti menjadi حَسَنًا sebagai persetujuan langsung terhadap instruksi membuka buku. Menggantikan فهمت dan catatan respons sebelumnya. Empat slot tetap identik tiga halaman; FROZEN tidak diubah.
