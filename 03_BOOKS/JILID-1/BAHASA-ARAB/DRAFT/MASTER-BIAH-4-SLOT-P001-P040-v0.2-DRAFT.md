@@ -5,11 +5,11 @@ Keputusan pemilik: tiga slot kanan atas berurutan pembukaan, instruksi Tartil, r
 | Halaman | Atas 1 pembukaan | Atas 2 instruksi | Atas 3 respons guru | Bawah respons murid | Target baru |
 |---|---|---|---|---|---|---|
 | P001 | السَّلَامُ عَلَيْكُمْ | رَدِّدُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | السَّلَامُ عَلَيْكُمْ |
-| P002 | السَّلَامُ عَلَيْكُمْ | اُنْظُرُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | وَعَلَيْكُمُ السَّلَامُ |
-| P003 | بِسْمِ اللَّهِ | اِسْمَعُوا | أَحْسَنْتُمْ | نَعَمْ | بِسْمِ اللَّهِ |
-| P004 | اِجْلِسُوا | اُنْظُرُوا | أَحْسَنْتُمْ | نَعَمْ | اِجْلِسُوا |
-| P005 | اِجْلِسُوا | اِنْتَبِهُوا | أَحْسَنْتُمْ | نَعَمْ | اِسْمَعُوا |
-| P006 | بِسْمِ اللَّهِ | أَعِيدُوا | أَحْسَنْتُمْ | نَعَمْ | اُنْظُرُوا |
+| P002 | صَبَاحُ الْخَيْرِ | اُنْظُرُوا | جَيِّدٌ | صَبَاحُ النُّورِ | وَعَلَيْكُمُ السَّلَامُ |
+| P003 | بِسْمِ اللَّهِ | اِسْمَعُوا | مُمْتَازٌ | نَعَمْ | بِسْمِ اللَّهِ |
+| P004 | اِجْلِسُوا | قَارِنُوا | صَحِيحٌ | حَاضِرٌ | اِجْلِسُوا |
+| P005 | هَيَّا | اِنْتَبِهُوا | مَا شَاءَ اللَّهُ | فَهِمْتُ | اِسْمَعُوا |
+| P006 | مَرْحَبًا | أَعِيدُوا | جَيِّدٌ جِدًّا | مَرْحَبًا بِكَ | اُنْظُرُوا |
 P001 tiga ungkapan selain salam berstatus PAPARAN. P002: salam REPEAT, instruksi dan apresiasi PAPARAN berulang, jawaban salam INTRODUCE. P003: basmalah INTRODUCE, jawaban salam REPEAT (guru mengucapkan salam secara lisan sebelum basmalah), instruksi dan apresiasi PAPARAN berulang. P004: basmalah REPEAT, instruksi duduk INTRODUCE, apresiasi dan respons murid PAPARAN berulang; murid duduk sebagai respons tindakan, نَعَمْ sebagai konfirmasi. P007–P040 belum diisi dalam register ini. نَعَمْ untuk pertanyaan ya/tidak, bukan jawaban salam. Tartil, Akhlak, Tahfidz, layout dan FROZEN tidak diubah.
 
 ## Klarifikasi pemilik — aturan terbaru
@@ -34,3 +34,6 @@ P006: ALIGNED-DRAFT. Sumber books/jilid-1/pages/QJ1-P006.md: صَ ضَ, ketebala
 
 ## Aturan anti-duplikasi panel — keputusan pemilik terbaru
 Seluruh 160 slot panel P001–P040 wajib unik lintas halaman dan lintas kategori. Normalisasi harakat, spasi, tanda baca dan variasi alif sebelum pemeriksaan; perubahan kosmetik tidak dianggap ungkapan baru. Periksa seluruh inventaris sebelum setiap penambahan. Tetap sederhana dan kontekstual; pengulangan pedagogis serta target resmi FROZEN dilaksanakan secara lisan, bukan duplikasi panel. Aturan ini menggantikan kebijakan pengulangan teks panel sebelumnya, bukan kebijakan pengulangan lisan. P001–P006 wajib audit dan revisi duplikasi sebelum melanjutkan P007; status NEEDS_DEDUPLICATION. Jika keunikan bertentangan dengan kesederhanaan atau target resmi, catat konflik untuk keputusan pemilik. Tidak mengubah FROZEN atau komponen lain.
+
+## Revisi anti-duplikasi P001–P006
+Status ALIGNED-DRAFT, menggantikan seluruh catatan pilihan panel sebelumnya. Audit normalisasi 24/24 unik, nol duplikasi. P001 talqin ب ت ث; P002 pengamatan ء/أ dan salam pagi; P003 simak makhraj ج ح خ, نعم menjawab pertanyaan kesiapan lisan; P004 bandingkan titik د/ذ dan ر/ز, حاضر sebagai konfirmasi; P005 perhatian kontras س/ش, فهمت setelah konfirmasi pemahaman; P006 ulang bunyi tebal ص ض, respons bawah membalas sapaan. Target FROZEN tetap pada kolom target dan dipraktikkan lisan, termasuk target yang tidak tercetak. Ungkapan tambahan hanya paparan, bukan target penguasaan baru. Panel belum disahkan untuk cetak.
