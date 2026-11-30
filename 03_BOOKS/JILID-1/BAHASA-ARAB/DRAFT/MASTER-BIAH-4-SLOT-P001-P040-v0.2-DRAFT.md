@@ -8,7 +8,7 @@ Keputusan pemilik: tiga slot kanan atas berurutan pembukaan, instruksi Tartil, r
 | P002 | السَّلَامُ عَلَيْكُمْ | اُنْظُرُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | وَعَلَيْكُمُ السَّلَامُ |
 | P003 | بِسْمِ اللَّهِ | اِسْمَعُوا | أَحْسَنْتُمْ | نَعَمْ | بِسْمِ اللَّهِ |
 | P004 | اِجْلِسُوا | اُنْظُرُوا | أَحْسَنْتُمْ | نَعَمْ | اِجْلِسُوا |
-| P005 | اِجْلِسُوا | اِسْمَعُوا | أَحْسَنْتُمْ | نَعَمْ | اِسْمَعُوا |
+| P005 | اِجْلِسُوا | اِنْتَبِهُوا | أَحْسَنْتُمْ | نَعَمْ | اِسْمَعُوا |
 P001 tiga ungkapan selain salam berstatus PAPARAN. P002: salam REPEAT, instruksi dan apresiasi PAPARAN berulang, jawaban salam INTRODUCE. P003: basmalah INTRODUCE, jawaban salam REPEAT (guru mengucapkan salam secara lisan sebelum basmalah), instruksi dan apresiasi PAPARAN berulang. P004: basmalah REPEAT, instruksi duduk INTRODUCE, apresiasi dan respons murid PAPARAN berulang; murid duduk sebagai respons tindakan, نَعَمْ sebagai konfirmasi. P006–P040 belum diisi dalam register ini. نَعَمْ untuk pertanyaan ya/tidak, bukan jawaban salam. Tartil, Akhlak, Tahfidz, layout dan FROZEN tidak diubah.
 
 ## Klarifikasi pemilik — aturan terbaru
@@ -26,3 +26,5 @@ P003 revisi: ALIGNED-DRAFT. Sumber books/jilid-1/pages/QJ1-P003.md: جَ حَ خ
 P004 revisi: ALIGNED-DRAFT. Sumber books/jilid-1/pages/QJ1-P004.md: kontras titik د/ذ dan ر/ز. اِجْلِسُوا INTRODUCE pada pengondisian sesuai FROZEN; اُنْظُرُوا paparan berulang sambil menunjuk pasangan huruf; apresiasi dan konfirmasi paparan berulang. Murid duduk dan melihat sebagai respons tindakan; نَعَمْ untuk konfirmasi lisan. Menggantikan usulan P004 lama. Panel cetak belum disahkan.
 
 P005: ALIGNED-DRAFT. Sumber books/jilid-1/pages/QJ1-P005.md: kontras bunyi سَ dan شَ melalui talqin. اِجْلِسُوا REPEAT, اِسْمَعُوا INTRODUCE sesuai FROZEN (sebelumnya paparan), guru memperagakan dua bunyi, apresiasi dan konfirmasi PAPARAN berulang; نَعَمْ untuk pertanyaan kesiapan lisan. Panel cetak belum disahkan.
+
+P005 revisi pemilik: hindari pengulangan slot instruksi yang tidak diperlukan; اِنْتَبِهُوا menggantikan اِسْمَعُوا sebagai paparan kontekstual untuk kontras سَ شَ. Target resmi اِسْمَعُوا tetap diajarkan lisan pada P005 sesuai FROZEN, tidak diganti sebagai target akuisisi. Catatan ini supersedes pilihan panel P005 sebelumnya. Panel belum disahkan untuk cetak.
