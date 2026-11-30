@@ -16,7 +16,10 @@ Keputusan pemilik: tiga slot kanan atas berurutan pembukaan, instruksi Tartil, r
 | P010 | هَيَّا | اِفْتَحُوا الْكِتَابَ | مَا شَاءَ اللَّهُ | حَسَنًا | Review P001–009 |
 | P011 | هَيَّا | اِفْتَحُوا الْكِتَابَ | مَا شَاءَ اللَّهُ | حَسَنًا | اِفْتَحُوا الْكِتَابَ |
 | P012 | هَيَّا | اِفْتَحُوا الْكِتَابَ | مَا شَاءَ اللَّهُ | حَسَنًا | أَغْلِقُوا الْكِتَابَ |
-P001 tiga ungkapan selain salam berstatus PAPARAN. P002: salam REPEAT, instruksi dan apresiasi PAPARAN berulang, jawaban salam INTRODUCE. P003: basmalah INTRODUCE, jawaban salam REPEAT (guru mengucapkan salam secara lisan sebelum basmalah), instruksi dan apresiasi PAPARAN berulang. P004: basmalah REPEAT, instruksi duduk INTRODUCE, apresiasi dan respons murid PAPARAN berulang; murid duduk sebagai respons tindakan, نَعَمْ sebagai konfirmasi. P013–P040 belum diisi dalam register ini. نَعَمْ untuk pertanyaan ya/tidak, bukan jawaban salam. Tartil, Akhlak, Tahfidz, layout dan FROZEN tidak diubah.
+| P013 | صَبَاحُ الْخَيْرِ | مَرَّةً أُخْرَى | صَحِيحٌ | صَبَاحُ النُّورِ | اُكْتُبُوا |
+| P014 | صَبَاحُ الْخَيْرِ | مَرَّةً أُخْرَى | صَحِيحٌ | صَبَاحُ النُّورِ | مَرَّةً أُخْرَى |
+| P015 | صَبَاحُ الْخَيْرِ | مَرَّةً أُخْرَى | صَحِيحٌ | صَبَاحُ النُّورِ | رَدِّدُوا مَعِي |
+P001 tiga ungkapan selain salam berstatus PAPARAN. P002: salam REPEAT, instruksi dan apresiasi PAPARAN berulang, jawaban salam INTRODUCE. P003: basmalah INTRODUCE, jawaban salam REPEAT (guru mengucapkan salam secara lisan sebelum basmalah), instruksi dan apresiasi PAPARAN berulang. P004: basmalah REPEAT, instruksi duduk INTRODUCE, apresiasi dan respons murid PAPARAN berulang; murid duduk sebagai respons tindakan, نَعَمْ sebagai konfirmasi. P016–P040 belum diisi dalam register ini. نَعَمْ untuk pertanyaan ya/tidak, bukan jawaban salam. Tartil, Akhlak, Tahfidz, layout dan FROZEN tidak diubah.
 
 ## Klarifikasi pemilik — aturan terbaru
 Slot atas 1: pembukaan, sapaan dan pengondisian siswa (termasuk duduk dan kesiapan). Slot atas 2: instruksi/pertanyaan yang spesifik terhadap materi Tartil aktual halaman, misalnya identifikasi huruf, mencari bacaan, memperhatikan contoh; wajib membaca data halaman aktual sebelum mengisi. Slot atas 3: respons guru terhadap bacaan/jawaban murid, apresiasi atau koreksi. Slot bawah: respons murid yang relevan dengan interaksi. P001–P006 telah diselaraskan sebagai DRAFT, belum final. Jika jadwal target FROZEN tidak cocok dengan kategori, catat konflik dan jangan mengubah FROZEN diam-diam. Tidak mengubah materi Tartil atau komponen lain.
@@ -61,3 +64,6 @@ Empat slot identik: هَيَّا، اِفْتَحُوا الْكِتَابَ، �
 
 ## Koreksi pemilik siklus 4
 Respons murid P010–P012 diganti menjadi حَسَنًا sebagai persetujuan langsung terhadap instruksi membuka buku. Menggantikan فهمت dan catatan respons sebelumnya. Empat slot tetap identik tiga halaman; FROZEN tidak diubah.
+
+## Siklus 5 P013–P015 — ALIGNED-DRAFT
+Sapaan pagi صباح الخير dan jawaban langsung صباح النور; instruksi مرة أخرى untuk pengulangan bunyi pendek هَ وَ يَ (P013), integrasi fathah (P014), dan otomatisasi fathah (P015), tanpa memaksa kecepatan. Respons guru صحيح hanya setelah bacaan tepat. Respons bawah dipraktikkan segera setelah sapaan, bukan setelah koreksi. Sapaan diasumsikan untuk sesi pagi; target FROZEN P013 اكتبوا, P014 مرة أخرى, P015 رددوا معي tetap sesuai jadwal lisan; target menulis tidak mengubah latihan Tartil. Sumber books/jilid-1/pages/QJ1-P013.md, QJ1-P014.md, QJ1-P015.md. Audit 60 slot, 20 ungkapan unik, masing-masing tiga halaman berurutan, nol pelanggaran. Belum disahkan cetak; batas literasi sumber halaman tetap memerlukan keputusan editorial.
