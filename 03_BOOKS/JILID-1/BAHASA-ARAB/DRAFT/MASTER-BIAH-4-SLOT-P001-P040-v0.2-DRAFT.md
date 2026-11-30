@@ -5,4 +5,5 @@ Keputusan pemilik: tiga slot kanan atas berurutan pembukaan, instruksi Tartil, r
 | Halaman | Atas 1 pembukaan | Atas 2 instruksi | Atas 3 respons guru | Bawah respons murid | Target baru |
 |---|---|---|---|---|---|---|
 | P001 | السَّلَامُ عَلَيْكُمْ | اِسْمَعُوا | أَحْسَنْتُمْ | نَعَمْ | السَّلَامُ عَلَيْكُمْ |
-P001 tiga ungkapan selain salam berstatus PAPARAN. P002–P040 belum diisi dalam register ini. نَعَمْ untuk pertanyaan ya/tidak, bukan jawaban salam. Tartil, Akhlak, Tahfidz, layout dan FROZEN tidak diubah.
+| P002 | السَّلَامُ عَلَيْكُمْ | اِسْمَعُوا | أَحْسَنْتُمْ | وَعَلَيْكُمُ السَّلَامُ | وَعَلَيْكُمُ السَّلَامُ |
+P001 tiga ungkapan selain salam berstatus PAPARAN. P002: salam REPEAT, instruksi dan apresiasi PAPARAN berulang, jawaban salam INTRODUCE. P003–P040 belum diisi dalam register ini. نَعَمْ untuk pertanyaan ya/tidak, bukan jawaban salam. Tartil, Akhlak, Tahfidz, layout dan FROZEN tidak diubah.
