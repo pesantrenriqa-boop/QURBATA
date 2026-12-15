@@ -60,3 +60,14 @@ FINAL = Approved content.
 FREEZE = Official source, changes require revision decision.
 DRAFT = Work in progress.
 ARCHIVE = Historical record, not active source.
+
+## OFFICIAL MASTER — 2026-12-15
+
+Jilid 1 FINAL/FROZEN v1.0.0: [Freeze Manifest](../OFFICIAL-MASTER/JILID-1/FREEZE-MANIFEST.md). PDF final pada commit tetap adalah otoritas isi dan desain Jilid 1 jika sumber lama bertentangan. Register jilid lanjutan tetap berlaku sesuai scope masing-masing. Jangan mengubah PDF frozen.
+
+### Audit penyelarasan (OPEN)
+- Master Tartil v1.1 bagian 11 masih menempatkan PDF di bawah register; gunakan precedence manifest untuk J1 final.
+- Register integrasi P001–P040 v1.3 dan Panduan Guru v3.1 draft memiliki distribusi ungkapan berbeda, misalnya P002–P009. Bedakan panel cetak, target akuisisi lisan dan paparan guru; jangan menyatakan konflik isi PDF sebelum pemeriksaan halaman.
+- Audit Tartil, Bahasa Arab, Tahfidz, Akhlak per halaman terhadap PDF final. Catat sumber, halaman PDF, nilai lama, nilai aktual, status dan tindakan. Semua baris belum diverifikasi terhadap PDF pada audit ini.
+- Penilaian Tartil A–C lanjut, D–E ulang; domain lain terpisah sesuai manifest. Panduan Guru v3.1 masih draft.
+- RIQA OS: jangan migrasi data produksi sebelum crosswalk terverifikasi. Tidak ada sinkronisasi aplikasi yang diklaim selesai.
