@@ -1,25 +1,64 @@
 # QJ2-P018 — Fathatain IV
 
-**Status:** DRAF PRODUKSI — BELUM FROZEN / BELUM SIAP CETAK  
-**Tanggal:** 21 Desember 2026  
+**Status:** DRAF REVISI — AUDIT STRUKTURAL LULUS / BELUM FROZEN / BELUM SIAP CETAK  
+**Tanggal:** 22 Desember 2026  
 **Kode halaman:** QJ2-P018  
-**Fokus:** Fathatain akhir pada ف ق ك ل م.  
-**Dasar operasional:** instruksi pemilik akademik 15 Desember 2026 (lanjutan halaman 17 Fathatain III), ditegaskan 21 Desember. Master Juli masih memetakan P018 ke hamzah; inventaris historis pada commit 2d3fff34 juga belum mengikuti urutan Desember. Draf ini tidak mengganti master/registry atau status halaman 1–17; perlu penyelarasan Decision-ID resmi sebelum publikasi.
+**Fokus:** fathatain langsung pada ع غ ف ق.  
+**Keputusan:** Keputusan pemilik akademik 22 Desember 2026: P018 ع غ ف ق; P019 ك ل م ه و. Halaman P015–P017 dipertahankan. Murojaah mengulang kompetensi, bukan menyalin daftar kata: gunakan kosakata berbeda. Fathatain langsung pada huruf fokus; tanpa mad, sukun, atau tasydid pada bidang Tartil. 24 slot, 8 baris GRID-3.
 
 ## Tartil — 24 kosakata
 
-Urutan tiap baris dibaca dari kanan ke kiri (kolom pertama = kotak kanan). Delapan baris GRID-3, tanpa terjemahan pada bidang peserta.
+Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P017 (س ش ص ض ط ظ), bukan salinan daftar P017. Daftar aktual P017 belum dapat ditemukan, sehingga ketidakduplikatan terhadap sumber P017 belum dapat diverifikasi. Arti hanya di catatan guru.
 
 | Kanan | Tengah | Kiri |
 |---|---|---|
-| كَتِفًا | وَرَقًا | سَمَكًا |
-| جَبَلًا | قَلَمًا | شَرَفًا |
-| طَبَقًا | مَلِكًا | جَمَلًا |
-| قَدَمًا | طَرَفًا | عَرَقًا |
-| فَلَكًا | عَسَلًا | قَسَمًا |
-| صَدَفًا | شَفَقًا | شَرَكًا |
-| عَمَلًا | نَغَمًا | نَفَقًا |
-| مَلَكًا | بَطَلًا | حُلُمًا |
+| طَمَعًا | صِبَغًا | كَتِفًا |
+| وَرَقًا | جَزَعًا | شَرَفًا |
+| فَزَعًا | صَمَغًا | طَبَقًا |
+| طَرَفًا | وَجَعًا | عَرَقًا |
+| شَبَعًا | صَدَفًا | نَفَقًا |
+| شَفَقًا | هَلَعًا | تَلَفًا |
+| نَفَسًا | عَطَشًا | قَفَصًا |
+| مَرَضًا | غَلَطًا | غِلَظًا |
+
+## Audit fokus dan leksikal (guru; tidak dicetak)
+
+| Distribusi | Jumlah |
+|---|---:|
+| ع | 6 |
+| غ | 2 |
+| ف | 5 |
+| ق | 5 |
+| Murojaah س ش ص ض ط ظ | 6 (1 tiap huruf) |
+
+| Slot | Kata | Arti untuk guru | Jenis |
+|---|---|---|---|
+| 01 | طَمَعًا | ketamakan | Fokus |
+| 02 | صِبَغًا | pewarna/celupan (jamak) | Fokus |
+| 03 | كَتِفًا | bahu | Fokus |
+| 04 | وَرَقًا | daun/kertas | Fokus |
+| 05 | جَزَعًا | keluh kesah | Fokus |
+| 06 | شَرَفًا | kehormatan | Fokus |
+| 07 | فَزَعًا | ketakutan | Fokus |
+| 08 | صَمَغًا | keluarnya getah | Fokus |
+| 09 | طَبَقًا | piring | Fokus |
+| 10 | طَرَفًا | ujung/sisi | Fokus |
+| 11 | وَجَعًا | rasa sakit | Fokus |
+| 12 | عَرَقًا | keringat | Fokus |
+| 13 | شَبَعًا | rasa kenyang | Fokus |
+| 14 | صَدَفًا | cangkang | Fokus |
+| 15 | نَفَقًا | terowongan | Fokus |
+| 16 | شَفَقًا | cahaya senja | Fokus |
+| 17 | هَلَعًا | keluh kesah/panik | Fokus |
+| 18 | تَلَفًا | kerusakan | Fokus |
+| 19 | نَفَسًا | napas | Murojaah |
+| 20 | عَطَشًا | haus | Murojaah |
+| 21 | قَفَصًا | sangkar | Murojaah |
+| 22 | مَرَضًا | penyakit | Murojaah |
+| 23 | غَلَطًا | kesalahan | Murojaah |
+| 24 | غِلَظًا | kekasaran/ketebalan | Murojaah |
+
+Catatan kata kurang lazim: صِبَغًا adalah jamak صِبْغَة (https://kalimmat.com/مصبغة); صَمَغًا masdar صَمِغَ menurut https://www.arabicterminology.com/content/صَمِغَ dan varian muḥarrak dalam https://www.ibnalarabi.com/books/qamus-muhit.php?id=6120; غِلَظًا masdar غَلُظَ menurut Lisan al-Arab (https://ablibrary.net/book_content/b/3495/449?lang=en). Perlu tashih ahli untuk pemilihan kata kurang lazim.
 
 ## Bahasa Arab — murojaah P016–P017
 
@@ -46,8 +85,6 @@ Potongan hadis, riwayat Muslim 2593 sesuai rekaman P017; verifikasi takhrij sebe
 
 ## Catatan produksi (tidak dicetak)
 
-- 24 kosakata Arab bermakna, bukan klaim kutipan/ayat Qurani; 3 huruf dasar tulisan, ditambah alif ejaan fathatain. Alif penyangga bukan materi mad; baca sambung dengan bunyi -an pada latihan.
-- Distribusi akhir: ف 4, ق 5, ك 5, ل 5, م 5. Tidak ada sukun, tasydid, mad internal, atau harakat panjang pada bidang utama. Audit otomatis: 24 bentuk unik, setiap bentuk berakhir ـًا pada salah satu huruf target.
-- Pertahankan parent page halaman 17, delapan baris, variasi GRID-3, Tartil dominan, panel pendukung ringkas, header/footer, font Utsmani, nomor 18, kolom nilai, tanggal, paraf. Rujukan grid: commit 668d5b3a36df4a0a42d314f381bdd0a951cf08f9. Ukuran A5 potret mengikuti standar produksi yang diketahui; jangan mengubah master visual. File produksi P017 dan master visual aktual belum berhasil ditemukan, sehingga belum ada verifikasi tipografi atau PDF identik.
-- Asesmen Tartil individual berdasarkan kompetensi halaman: A, B, C lanjut; D, E ulang. Bahasa Arab, Tahfidz, Akhlak dinilai terpisah.
-- Tashih leksikal, qiraah, teks ayat/hadis, pembandingan terhadap P017, QR, font, dan output layout sebelum siap cetak.
+- Audit otomatis: setiap slot berupa tiga huruf dengan dua harakat pendek, fathatain pada huruf terakhir dan alif penyangga ejaan; 24/24 unik per halaman, 48/48 unik antara P018 dan P019. Alif penyangga bukan pembelajaran mad; latihan dibaca sambung -an. Tidak ada sukun, tasydid, atau mad internal.
+- Pertahankan layout sebelumnya, A5 potret, Tartil dominan, Bahasa Arab di kanan, Tahfidz/Nidom di kiri, font Utsmani, nilai/tanggal/paraf, motto تعلّم اعمل علّم. Tidak mengubah P015–P017. File visual final belum ditemukan dan belum diuji cetak.
+- Tidak diklaim sebagai token Qurani tanpa Source-ID. Asesmen A–C lanjut, D–E ulang; BA, Tahfidz, Akhlak dinilai terpisah; tashih ahli, QR dan layout masih diperlukan.
