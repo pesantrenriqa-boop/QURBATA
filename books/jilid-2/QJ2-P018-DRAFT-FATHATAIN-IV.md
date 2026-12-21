@@ -6,6 +6,8 @@
 **Fokus:** fathatain langsung pada ع غ ف ق.  
 **Keputusan:** Keputusan pemilik akademik 22 Desember 2026: P018 ع غ ف ق; P019 ك ل م ه و. Halaman P015–P017 dipertahankan. Murojaah mengulang kompetensi, bukan menyalin daftar kata: gunakan kosakata berbeda. Fathatain langsung pada huruf fokus; tanpa mad, sukun, atau tasydid pada bidang Tartil. 24 slot, 8 baris GRID-3.
 
+**Revisi distribusi:** penambahan 4 kosakata fathatain pada ع sesuai arahan pemilik akademik; total 10 contoh ع. Empat slot fokus ف/ق dialihkan, enam slot murojaah tetap.
+
 ## Tartil — 24 kosakata
 
 Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P017 (س ش ص ض ط ظ), bukan salinan daftar P017. Daftar aktual P017 belum dapat ditemukan, sehingga ketidakduplikatan terhadap sumber P017 belum dapat diverifikasi. Arti hanya di catatan guru.
@@ -13,11 +15,11 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P017 (س 
 | Kanan | Tengah | Kiri |
 |---|---|---|
 | طَمَعًا | صِبَغًا | كَتِفًا |
-| وَرَقًا | جَزَعًا | شَرَفًا |
+| وَرَقًا | جَزَعًا | قِطَعًا |
 | فَزَعًا | صَمَغًا | طَبَقًا |
-| طَرَفًا | وَجَعًا | عَرَقًا |
-| شَبَعًا | صَدَفًا | نَفَقًا |
-| شَفَقًا | هَلَعًا | تَلَفًا |
+| طَرَفًا | وَجَعًا | سِلَعًا |
+| شَبَعًا | رُقَعًا | نَفَقًا |
+| جُرَعًا | هَلَعًا | تَلَفًا |
 | نَفَسًا | عَطَشًا | قَفَصًا |
 | مَرَضًا | غَلَطًا | غِلَظًا |
 
@@ -25,10 +27,10 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P017 (س 
 
 | Distribusi | Jumlah |
 |---|---:|
-| ع | 6 |
+| ع | 10 |
 | غ | 2 |
-| ف | 5 |
-| ق | 5 |
+| ف | 3 |
+| ق | 3 |
 | Murojaah س ش ص ض ط ظ | 6 (1 tiap huruf) |
 
 | Slot | Kata | Arti untuk guru | Jenis |
@@ -38,17 +40,17 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P017 (س 
 | 03 | كَتِفًا | bahu | Fokus |
 | 04 | وَرَقًا | daun/kertas | Fokus |
 | 05 | جَزَعًا | keluh kesah | Fokus |
-| 06 | شَرَفًا | kehormatan | Fokus |
+| 06 | قِطَعًا | potongan-potongan | Fokus |
 | 07 | فَزَعًا | ketakutan | Fokus |
 | 08 | صَمَغًا | keluarnya getah | Fokus |
 | 09 | طَبَقًا | piring | Fokus |
 | 10 | طَرَفًا | ujung/sisi | Fokus |
 | 11 | وَجَعًا | rasa sakit | Fokus |
-| 12 | عَرَقًا | keringat | Fokus |
+| 12 | سِلَعًا | barang dagangan | Fokus |
 | 13 | شَبَعًا | rasa kenyang | Fokus |
-| 14 | صَدَفًا | cangkang | Fokus |
+| 14 | رُقَعًا | tambalan/potongan kain | Fokus |
 | 15 | نَفَقًا | terowongan | Fokus |
-| 16 | شَفَقًا | cahaya senja | Fokus |
+| 16 | جُرَعًا | tegukan/dosis | Fokus |
 | 17 | هَلَعًا | keluh kesah/panik | Fokus |
 | 18 | تَلَفًا | kerusakan | Fokus |
 | 19 | نَفَسًا | napas | Murojaah |
