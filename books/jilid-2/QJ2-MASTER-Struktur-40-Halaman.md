@@ -1,13 +1,17 @@
 # QJ2-MASTER — Struktur Buku QURBATA Jilid 2
 
 **Kode:** QJ2-MASTER  
-**Versi:** 0.25.0-id  
+**Versi:** 0.25.1-id  
 **Status:** Draf Terkendali — Direbasiskan  
-**Tanggal:** 29 Juli 2026  
+**Tanggal:** 22 Desember 2026 (revisi terbatas P015–P019; baseline historis 29 Juli 2026)  
 **Jumlah Halaman Inti:** 40 halaman materi baca  
 **Model:** 1 halaman = 1 pertemuan; maksimal 2 bila prasyarat dikuasai  
 **Prasyarat:** Mastery Gate QURBATA Jilid 1  
 **Landasan revisi:** ANA-QJ2-MAD-001 dan DEC-CUR-012
+
+## Keputusan revisi terbatas 22 Desember 2026
+
+Pemilik akademik mengesahkan P018 Fathatain IV (ع غ ف ق) dan P019 Fathatain V (ك ل م ه و), dengan P015–P017 tetap pada urutan produksi Desember. Pemetaan P015–P017 di tabel diselaraskan dengan rekaman sebelumnya tanpa mengubah materi halaman. Untuk P018–P019, 24 slot dalam 8 baris, 18 latihan fokus dan 6 murojaah kompetensi dengan kata berbeda, fathatain langsung pada huruf sasaran; tanpa mad internal, sukun, tasydid. Rasio ini merupakan penerapan draf untuk kedua halaman, bukan perubahan seluruh master. Cakupan و pada P019 tertunda karena belum ada kandidat yang memenuhi batasan; tidak boleh dinyatakan lulus. Rujuk `QJ2-P018-DRAFT-FATHATAIN-IV.md` dan `QJ2-P019-DRAFT-FATHATAIN-V.md`. Ketentuan dan urutan historis di luar P015–P019 tidak ditinjau dalam revisi ini; tidak boleh dianggap telah diselaraskan dengan keputusan Desember lainnya.
 
 ## 1. Hasil Akhir Jilid
 
@@ -46,11 +50,11 @@ Peserta mampu membaca bentuk huruf bersambung pada posisi awal, tengah, dan akhi
 | 12 | QJ2-P012 | ك: perubahan khas tiap posisi | 24 × 3 huruf |
 | 13 | QJ2-P013 | ل م: perubahan alur sambung | 24 × 3 huruf |
 | 14 | QJ2-P014 | ع غ: variasi awal–tengah–akhir | 24 × 3 huruf |
-| 15 | QJ2-P015 | ه: bentuk unik berubah | 24 × 3 huruf |
-| 16 | QJ2-P016 | ت ة ه: ta panjang, ta bulat, ha | 24 × 3 huruf |
-| 17 | QJ2-P017 | ي ى: kontras bentuk akhir | 24 × 3 huruf |
-| 18 | QJ2-P018 | ء أ إ ؤ ئ: kursi hamzah | 24 × 3 huruf |
-| 19 | QJ2-P019 | integrasi keluarga bentuk dan pemutus | 24 × 3 huruf |
+| 15 | QJ2-P015 | Fathatain I: ب ت ث ن ي (produksi Desember; materi tetap) | 24 slot |
+| 16 | QJ2-P016 | Fathatain II: ج ح خ د ذ ر ز (produksi Desember; materi tetap) | 24 slot |
+| 17 | QJ2-P017 | Fathatain III: س ش ص ض ط ظ (produksi Desember; materi tetap) | 24 slot |
+| 18 | QJ2-P018 | Fathatain IV: ع غ ف ق | 18 fokus + 6 murojaah, 8 × 3 slot |
+| 19 | QJ2-P019 | Fathatain V: ك ل م ه و (و tertunda) | 18 fokus + 6 murojaah, 8 × 3 slot |
 | 20 | QJ2-P020 | evaluasi bentuk II + Checkpoint Nama Huruf III | 24 × 3 huruf + panel lisan |
 | 21 | QJ2-P021 | fathatain | 8 × 3 + 16 × 4 |
 | 22 | QJ2-P022 | kasratain | 8 × 3 + 16 × 4 |
@@ -134,3 +138,5 @@ Panel ini tidak mengambil kotak materi baca dan tidak mengubah fokus sambung–t
 | Versi | Tanggal | Ringkasan |
 |---|---|---|
 | 0.25.0-id | 30 Juli 2026 | Menetapkan murojaah kompetensi tanpa regresi serta checkpoint nama huruf P020/P040 |
+
+| 0.25.1-id | 22 Desember 2026 | Revisi terbatas peta P015–P019 sesuai keputusan pengguna; P018/P019 draf diselaraskan; murojaah kompetensi memakai kata berbeda |
