@@ -3,39 +3,65 @@
 **Status:** DRAF REVISI — AUDIT STRUKTURAL LULUS / CAKUPAN و TERTUNDA / BELUM SIAP CETAK  
 **Tanggal:** 22 Desember 2026  
 **Kode halaman:** QJ2-P019  
-**Fokus:** fathatain langsung pada huruf ع غ ه و; huruf و belum memiliki kandidat yang memenuhi batasan.  
-**Keputusan pemilik akademik 22 Desember 2026:** fathatain wajib langsung pada huruf fokus, gunakan kosakata sahih dan isi sisa slot dengan murojaah terkontrol, tanpa mad, sukun, atau tasydid. Menggantikan draf P019 sebelumnya; P001–P018 tidak diubah. Master Juli/Oktober belum diselaraskan.
+**Fokus:** fathatain langsung pada ك ل م ه و; kandidat و belum ditemukan dalam batas materi.  
+**Keputusan:** Keputusan pemilik akademik 22 Desember 2026: P018 ع غ ف ق; P019 ك ل م ه و. Halaman P015–P017 dipertahankan. Murojaah mengulang kompetensi, bukan menyalin daftar kata: gunakan kosakata berbeda. Fathatain langsung pada huruf fokus; tanpa mad, sukun, atau tasydid pada bidang Tartil. 24 slot, 8 baris GRID-3.
 
-## Tartil — 24 kosakata (revisi)
+## Tartil — 24 kosakata
 
-Delapan baris GRID-3. Baca kanan ke kiri (kolom pertama adalah kotak kanan). Baris 1–5 merupakan fokus; baris 6–8 merupakan murojaah P018. Terjemahan tidak dicetak di bidang peserta.
+Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P018 menggunakan 6 kosakata berbeda. Arti hanya di catatan guru.
 
 | Kanan | Tengah | Kiri |
 |---|---|---|
-| طَمَعًا | صِبَغًا | سَفَهًا |
-| جَزَعًا | فَزَعًا | شَبَهًا |
-| وَجَعًا | صَمَغًا | وَلَهًا |
-| شَبَعًا | هَلَعًا | بَلَهًا |
-| جَشَعًا | وَلَعًا | فَرَهًا |
-| كَتِفًا | وَرَقًا | سَمَكًا |
-| جَبَلًا | قَلَمًا | شَرَفًا |
-| طَبَقًا | مَلِكًا | عَمَلًا |
+| سَمَكًا | جَبَلًا | قَلَمًا |
+| سَفَهًا | مَلِكًا | قَدَمًا |
+| جَمَلًا | شَبَهًا | مَلَكًا |
+| كَرَمًا | عَسَلًا | وَلَهًا |
+| فَلَكًا | نَغَمًا | عَمَلًا |
+| فَرَهًا | حُلُمًا | شَرَكًا |
+| جَشَعًا | سَلَفًا | حَنَقًا |
+| وَلَعًا | خَلَفًا | غَرَقًا |
 
-## Audit fokus dan sumber murojaah
+## Audit fokus dan leksikal (guru; tidak dicetak)
 
-| Huruf | Jumlah | Kosakata |
-|---|---:|---|
-| ع | 8 | طَمَعًا، جَزَعًا، فَزَعًا، وَجَعًا، شَبَعًا، هَلَعًا، جَشَعًا، وَلَعًا |
-| غ | 2 | صِبَغًا، صَمَغًا |
-| ه | 5 | سَفَهًا، شَبَهًا، وَلَهًا، بَلَهًا، فَرَهًا |
-| و | 0 | Tertunda: belum ditemukan kosakata sahih yang memenuhi seluruh batasan. |
-| Murojaah | 9 | K001, K002, K003, K004, K005, K006, K007, K008, K019 pada QJ2-P018 (urutan kanan ke kiri). |
+| Distribusi | Jumlah |
+|---|---:|
+| ك | 5 |
+| ل | 4 |
+| م | 5 |
+| ه | 4 |
+| و | 0 (belum ada kandidat sahih dalam batas materi) |
+| Murojaah ع ف ق | 6 (masing-masing 2) |
 
-- Audit struktur: 24/24 unik, tiga huruf dengan dua harakat pendek lalu fathatain pada huruf terakhir, alif penyangga ejaan, tanpa sukun, tasydid, atau mad internal.
-- Waw awal pada وَجَعًا / وَلَهًا bukan waw penerima fathatain; tidak dihitung sebagai fokus و. Contoh عَفْوًا, لَهْوًا, نَحْوًا dan عَدُوًّا dilarang di Tartil P019 karena sukun/tasydid. Tidak ada klaim penguasaan و pada halaman ini.
-- Catatan leksikal guru: صِبَغًا (jamak صِبْغَة, warna/celupan) tercatat dalam https://kalimmat.com/مصبغة (juga https://alameed.edu.iq/DocumentPdf/Library/eBook/A162.pdf#page=7). صَمَغًا (keluarnya getah) merupakan masdar صَمِغَ menurut https://www.arabicterminology.com/content/صَمِغَ; makna getah dengan harakat bergerak juga tercatat sebagai varian dalam https://www.ibnalarabi.com/books/qamus-muhit.php?id=6120. Bentuk umum الصَّمْغُ bersukun dan tidak digunakan. Bentuk صَمَغًا dan صِبَغًا kurang lazim bagi pemula, perlu tashih leksikal guru.
-- Masdar وَلَهًا, بَلَهًا, فَرَهًا terdaftar dalam Qabas: https://sina.birzeit.edu/qabas/lemma/2020975300 ; https://sina.birzeit.edu/qabas/lemma/2020477000 ; https://sina.birzeit.edu/qabas/lemma/2020268400 . Semua contoh adalah latihan kosakata, tidak diklaim token Qurani tanpa Source-ID.
-- Draf yang ditolak sebelumnya dapat ditelusuri melalui riwayat commit 7b25124e742552ec7f8d73c86d36ceb1ec1f9fb7.
+| Slot | Kata | Arti untuk guru | Jenis |
+|---|---|---|---|
+| 01 | سَمَكًا | ikan | Fokus |
+| 02 | جَبَلًا | gunung | Fokus |
+| 03 | قَلَمًا | pena | Fokus |
+| 04 | سَفَهًا | kebodohan | Fokus |
+| 05 | مَلِكًا | raja | Fokus |
+| 06 | قَدَمًا | kaki | Fokus |
+| 07 | جَمَلًا | unta | Fokus |
+| 08 | شَبَهًا | kemiripan | Fokus |
+| 09 | مَلَكًا | malaikat | Fokus |
+| 10 | كَرَمًا | kedermawanan | Fokus |
+| 11 | عَسَلًا | madu | Fokus |
+| 12 | وَلَهًا | kerinduan/kegelisahan | Fokus |
+| 13 | فَلَكًا | orbit | Fokus |
+| 14 | نَغَمًا | nada | Fokus |
+| 15 | عَمَلًا | pekerjaan | Fokus |
+| 16 | فَرَهًا | kegesitan/keaktifan | Fokus |
+| 17 | حُلُمًا | mimpi | Fokus |
+| 18 | شَرَكًا | perangkap | Fokus |
+| 19 | جَشَعًا | ketamakan | Murojaah |
+| 20 | سَلَفًا | pendahulu | Murojaah |
+| 21 | حَنَقًا | amarah | Murojaah |
+| 22 | وَلَعًا | kegemaran kuat | Murojaah |
+| 23 | خَلَفًا | penerus | Murojaah |
+| 24 | غَرَقًا | tenggelam | Murojaah |
+
+- Murojaah ع: جَشَعًا، وَلَعًا; ف: سَلَفًا، خَلَفًا; ق: حَنَقًا، غَرَقًا. Tidak satu pun menyalin daftar P018 yang aktif. غ belum mendapat kosakata murojaah baru yang terverifikasi; jangan mengklaim cakupan semua kompetensi P018.
+- و tidak dituntaskan dengan kata bersukun atau bertasydid seperti عَفْوًا، لَهْوًا، نَحْوًا، عَدُوًّا; penguasaan fathatain pada و tidak boleh dinyatakan lulus dari halaman ini.
+- Kata شَرَكًا bermakna perangkap (https://www.arabicterminology.com/?book=All&search=شرك); وَلَهًا dan فَرَهًا adalah masdar (https://sina.birzeit.edu/qabas/lemma/2020975300 dan https://sina.birzeit.edu/qabas/lemma/2020268400). Perlu tashih ahli untuk kelaziman dan penempatan materi.
 
 ## Bahasa Arab — usulan siklus baru P019
 
@@ -62,6 +88,7 @@ Potongan hadis, HR Muslim 1009: https://sunnah.com/muslim:1009. Tema tutur kata 
 
 ## Catatan produksi (tidak dicetak)
 
-- Pertahankan parent page P018: Tartil dominan, 8 baris × 3 kotak, Bahasa Arab kanan, Tahfidz/Nidom kiri, header/footer, font Utsmani, nomor 19, nilai, tanggal, paraf, motto تعلّم اعمل علّم. Ukuran A5 potret sesuai standar produksi yang diketahui; layout aktual belum diverifikasi.
-- Asesmen Tartil A–C lanjut, D–E ulang; jangan menilai penguasaan fathatain pada و dari halaman ini. Bahasa Arab, Tahfidz, Akhlak dinilai terpisah.
-- Gate sebelum siap cetak: tashih leksikal dan qiraah, validasi font/QR/layout, persetujuan dialog dan hadis, serta keputusan penempatan latihan و. 
+- Audit otomatis: setiap slot berupa tiga huruf dengan dua harakat pendek, fathatain pada huruf terakhir dan alif penyangga ejaan; 24/24 unik per halaman, 48/48 unik antara P018 dan P019. Alif penyangga bukan pembelajaran mad; latihan dibaca sambung -an. Tidak ada sukun, tasydid, atau mad internal.
+- Pertahankan layout sebelumnya, A5 potret, Tartil dominan, Bahasa Arab di kanan, Tahfidz/Nidom di kiri, font Utsmani, nilai/tanggal/paraf, motto تعلّم اعمل علّم. Tidak mengubah P015–P017. File visual final belum ditemukan dan belum diuji cetak.
+- Tidak diklaim sebagai token Qurani tanpa Source-ID. Asesmen A–C lanjut, D–E ulang; BA, Tahfidz, Akhlak dinilai terpisah; tashih ahli, QR dan layout masih diperlukan.
+- Cakupan و dan keputusan dialog/hadis P019 masih menunggu persetujuan.
