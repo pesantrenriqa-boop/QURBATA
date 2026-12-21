@@ -1,29 +1,41 @@
 # QJ2-P019 — Fathatain V
 
-**Status:** DIBLOKIR — REVISI KOMPETENSI / JANGAN DIGUNAKAN UNTUK PRODUKSI  
+**Status:** DRAF REVISI — AUDIT STRUKTURAL LULUS / CAKUPAN و TERTUNDA / BELUM SIAP CETAK  
 **Tanggal:** 22 Desember 2026  
 **Kode halaman:** QJ2-P019  
-**Fokus:** Fathatain pada kosakata yang mengandung ع غ ه و.  
-**Dasar operasional:** kelanjutan P018 Fathatain IV; Fathatain V (ع غ ه و) adalah usulan lanjutan dalam diskusi produksi 15 Desember 2026. Instruksi 22 Desember menghendaki kelanjutan sesuai urutan terbaru. Master Juli/Oktober belum selaras dengan urutan ini. Fokus P019, dialog, dan hadis masih usulan untuk konfirmasi pemilik akademik; tidak mengganti master atau halaman 1–18.
+**Fokus:** fathatain langsung pada huruf ع غ ه و; huruf و belum memiliki kandidat yang memenuhi batasan.  
+**Keputusan pemilik akademik 22 Desember 2026:** fathatain wajib langsung pada huruf fokus, gunakan kosakata sahih dan isi sisa slot dengan murojaah terkontrol, tanpa mad, sukun, atau tasydid. Menggantikan draf P019 sebelumnya; P001–P018 tidak diubah. Master Juli/Oktober belum diselaraskan.
 
-## Temuan koreksi 22 Desember 2026
+## Tartil — 24 kosakata (revisi)
 
-Pemilik akademik mengoreksi bahwa fathatain wajib langsung berada pada huruf fokus, bukan hanya bahwa huruf fokus muncul dalam kata. Dari 24 contoh lama hanya 4 berakhiran ع (وَجَعًا، هَلَعًا، جَزَعًا، فَزَعًا), 0 berakhiran غ, 0 berakhiran ه, dan 0 berakhiran و. Dengan demikian 20/24 gagal kriteria fokus. Data di bawah dipertahankan sebagai jejak draf ditolak, bukan materi peserta. Pengelompokan ع غ ه و adalah usulan sebelumnya, belum keputusan final. P018 tetap tidak berubah. Penyusunan ulang membutuhkan konfirmasi kelompok huruf P019 dan strategi untuk huruf yang kekurangan kosakata lazim tanpa sukun, mad, dan tasydid; jangan memaksakan contoh.
-
-## Tartil — 24 kosakata (DRAF LAMA DITOLAK)
-
-Urutan tiap baris dibaca dari kanan ke kiri (kolom pertama = kotak kanan). Delapan baris GRID-3, tanpa terjemahan pada bidang peserta.
+Delapan baris GRID-3. Baca kanan ke kiri (kolom pertama adalah kotak kanan). Baris 1–5 merupakan fokus; baris 6–8 merupakan murojaah P018. Terjemahan tidak dicetak di bidang peserta.
 
 | Kanan | Tengah | Kiri |
 |---|---|---|
-| عَدَدًا | غَضَبًا | هَدَفًا |
-| وَلَدًا | عَجَبًا | غَسَقًا |
-| هَرَمًا | وَتَرًا | عَنَبًا |
-| غَدَقًا | هَلَعًا | وَجَعًا |
-| عَطَشًا | غَرَضًا | هَرَبًا |
-| وَسَخًا | جَزَعًا | غَلَطًا |
-| لَهَبًا | وَحَلًا | فَزَعًا |
-| غُرَفًا | ذَهَبًا | وَطَنًا |
+| طَمَعًا | صِبَغًا | سَفَهًا |
+| جَزَعًا | فَزَعًا | شَبَهًا |
+| وَجَعًا | صَمَغًا | وَلَهًا |
+| شَبَعًا | هَلَعًا | بَلَهًا |
+| جَشَعًا | وَلَعًا | فَرَهًا |
+| كَتِفًا | وَرَقًا | سَمَكًا |
+| جَبَلًا | قَلَمًا | شَرَفًا |
+| طَبَقًا | مَلِكًا | عَمَلًا |
+
+## Audit fokus dan sumber murojaah
+
+| Huruf | Jumlah | Kosakata |
+|---|---:|---|
+| ع | 8 | طَمَعًا، جَزَعًا، فَزَعًا، وَجَعًا، شَبَعًا، هَلَعًا، جَشَعًا، وَلَعًا |
+| غ | 2 | صِبَغًا، صَمَغًا |
+| ه | 5 | سَفَهًا، شَبَهًا، وَلَهًا، بَلَهًا، فَرَهًا |
+| و | 0 | Tertunda: belum ditemukan kosakata sahih yang memenuhi seluruh batasan. |
+| Murojaah | 9 | K001, K002, K003, K004, K005, K006, K007, K008, K019 pada QJ2-P018 (urutan kanan ke kiri). |
+
+- Audit struktur: 24/24 unik, tiga huruf dengan dua harakat pendek lalu fathatain pada huruf terakhir, alif penyangga ejaan, tanpa sukun, tasydid, atau mad internal.
+- Waw awal pada وَجَعًا / وَلَهًا bukan waw penerima fathatain; tidak dihitung sebagai fokus و. Contoh عَفْوًا, لَهْوًا, نَحْوًا dan عَدُوًّا dilarang di Tartil P019 karena sukun/tasydid. Tidak ada klaim penguasaan و pada halaman ini.
+- Catatan leksikal guru: صِبَغًا (jamak صِبْغَة, warna/celupan) tercatat dalam https://kalimmat.com/مصبغة (juga https://alameed.edu.iq/DocumentPdf/Library/eBook/A162.pdf#page=7). صَمَغًا (keluarnya getah) merupakan masdar صَمِغَ menurut https://www.arabicterminology.com/content/صَمِغَ; makna getah dengan harakat bergerak juga tercatat sebagai varian dalam https://www.ibnalarabi.com/books/qamus-muhit.php?id=6120. Bentuk umum الصَّمْغُ bersukun dan tidak digunakan. Bentuk صَمَغًا dan صِبَغًا kurang lazim bagi pemula, perlu tashih leksikal guru.
+- Masdar وَلَهًا, بَلَهًا, فَرَهًا terdaftar dalam Qabas: https://sina.birzeit.edu/qabas/lemma/2020975300 ; https://sina.birzeit.edu/qabas/lemma/2020477000 ; https://sina.birzeit.edu/qabas/lemma/2020268400 . Semua contoh adalah latihan kosakata, tidak diklaim token Qurani tanpa Source-ID.
+- Draf yang ditolak sebelumnya dapat ditelusuri melalui riwayat commit 7b25124e742552ec7f8d73c86d36ceb1ec1f9fb7.
 
 ## Bahasa Arab — usulan siklus baru P019
 
@@ -50,9 +62,6 @@ Potongan hadis, HR Muslim 1009: https://sunnah.com/muslim:1009. Tema tutur kata 
 
 ## Catatan produksi (tidak dicetak)
 
-- 24 kosakata Arab bermakna; 8 baris × 3 kotak, tiga huruf dasar tulisan ditambah alif penyangga ejaan fathatain. Alif penyangga bukan materi mad; bunyi -an pada latihan baca sambung.
-- Fokus ع غ ه و tersebar di kata; masing-masing memperoleh enam item alokasi latihan utama (sebagian mengandung lebih dari satu huruf fokus). Huruf fokus tidak dipaksa menjadi huruf akhir karena bentuk berakhiran tertentu dapat membutuhkan sukun, mad, atau kosakata yang tidak lazim. Setiap kata tetap berakhir fathatain. Waw dipakai sebagai konsonan berharakat di awal kata.
-- Audit struktural: 24 bentuk unik, setiap token memiliki fathatain akhir dan alif penyangga, tiga huruf dasar tulisan, tidak ada sukun, tasydid atau mad internal pada bidang Tartil. Tidak diklaim sebagai token Qurani tanpa Source-ID. Tashih leksikal dan pengucapan tetap diperlukan.
-- Pertahankan parent page P018: Tartil dominan, delapan baris GRID-3, Bahasa Arab di kanan, Tahfidz/Nidom di blok kiri, header/footer, font Utsmani, nomor 19, kolom nilai, tanggal, paraf, motto تعلّم اعمل علّم. Ukuran A5 potret sesuai standar produksi yang diketahui. Jangan mengubah master visual atau halaman 1–18; file layout cetak aktual belum berhasil ditemukan, jadi belum ada verifikasi PDF/typografi.
-- Asesmen Tartil individual berdasarkan kompetensi halaman: A–C lanjut; D–E ulang. Bahasa Arab, Tahfidz, Akhlak dinilai terpisah.
-- Gate sebelum siap cetak: konfirmasi kompetensi P019, dialog/hadis, audit register, tashih, validasi font, QR kompetensi, pemeriksaan layout. P020 menunggu konfirmasi pemetaan; usulan evaluasi Fathatain I–V.
+- Pertahankan parent page P018: Tartil dominan, 8 baris × 3 kotak, Bahasa Arab kanan, Tahfidz/Nidom kiri, header/footer, font Utsmani, nomor 19, nilai, tanggal, paraf, motto تعلّم اعمل علّم. Ukuran A5 potret sesuai standar produksi yang diketahui; layout aktual belum diverifikasi.
+- Asesmen Tartil A–C lanjut, D–E ulang; jangan menilai penguasaan fathatain pada و dari halaman ini. Bahasa Arab, Tahfidz, Akhlak dinilai terpisah.
+- Gate sebelum siap cetak: tashih leksikal dan qiraah, validasi font/QR/layout, persetujuan dialog dan hadis, serta keputusan penempatan latihan و. 
