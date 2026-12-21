@@ -54,8 +54,9 @@ Registry baru hanya boleh dibuat bila objeknya benar-benar berbeda dan tidak dap
 ### Jilid 2
 
 - Master: `books/jilid-2/QJ2-MASTER-Struktur-40-Halaman.md`
-- Baseline kompetensi aktif:
-  - P001–P020: bentuk sambung dan keluarga huruf;
+- **Revisi terbatas 22 Desember 2026 (persetujuan pemilik akademik):** untuk P015–P019 gunakan peta Fathatain pada master v0.25.1-id; P015–P017 materi tetap, P018 fokus ع غ ف ق, P019 fokus ك ل م ه و (و tertunda). Murojaah berupa kompetensi dengan kosakata berbeda, bukan menyalin contoh. Draf P018/P019 berlaku untuk pengembangan, belum siap cetak. Bagian historis berikut belum diselaraskan untuk halaman lain.
+- Baseline kompetensi historis di luar lingkup revisi P015–P019:
+  - P001–P014 dan P020: bentuk sambung dan keluarga huruf (peta lama, belum diaudit terhadap produksi Desember);
   - P021–P024: tiga tanwin;
   - P025–P040: tangga mad asli dan kontras pendek–panjang sesuai `DEC-CUR-012` dan `DEC-CUR-013`.
 - Folder `regenerated/` adalah sumber terbaru untuk P001–P024.
