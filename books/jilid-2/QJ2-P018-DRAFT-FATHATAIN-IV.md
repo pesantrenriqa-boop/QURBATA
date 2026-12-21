@@ -6,7 +6,7 @@
 **Fokus:** fathatain langsung pada ع غ ف ق.  
 **Keputusan:** Keputusan pemilik akademik 22 Desember 2026: P018 ع غ ف ق; P019 ك ل م ه و. Halaman P015–P017 dipertahankan. Murojaah mengulang kompetensi, bukan menyalin daftar kata: gunakan kosakata berbeda. Fathatain langsung pada huruf fokus; tanpa mad, sukun, atau tasydid pada bidang Tartil. 24 slot, 8 baris GRID-3.
 
-**Revisi distribusi:** penambahan 4 kosakata fathatain pada ع sesuai arahan pemilik akademik; total 10 contoh ع. Empat slot fokus ف/ق dialihkan, enam slot murojaah tetap.
+**Revisi distribusi:** penambahan 4 kosakata fathatain pada ع sesuai arahan pemilik akademik; total 10 contoh ع. Empat slot fokus ف/ق dialihkan, enam slot murojaah tetap. Revisi berikutnya: tiga kosakata غ baru (مُضَغًا، دِبَغًا، فَرَغًا) ditambahkan, sehingga total غ menjadi 5; 10 contoh ع dan 6 murojaah tetap.
 
 ## Tartil — 24 kosakata
 
@@ -15,11 +15,11 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P017 (س 
 | Kanan | Tengah | Kiri |
 |---|---|---|
 | طَمَعًا | صِبَغًا | كَتِفًا |
-| وَرَقًا | جَزَعًا | قِطَعًا |
+| مُضَغًا | جَزَعًا | قِطَعًا |
 | فَزَعًا | صَمَغًا | طَبَقًا |
 | طَرَفًا | وَجَعًا | سِلَعًا |
-| شَبَعًا | رُقَعًا | نَفَقًا |
-| جُرَعًا | هَلَعًا | تَلَفًا |
+| شَبَعًا | رُقَعًا | دِبَغًا |
+| جُرَعًا | هَلَعًا | فَرَغًا |
 | نَفَسًا | عَطَشًا | قَفَصًا |
 | مَرَضًا | غَلَطًا | غِلَظًا |
 
@@ -28,9 +28,9 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P017 (س 
 | Distribusi | Jumlah |
 |---|---:|
 | ع | 10 |
-| غ | 2 |
-| ف | 3 |
-| ق | 3 |
+| غ | 5 |
+| ف | 2 |
+| ق | 1 |
 | Murojaah س ش ص ض ط ظ | 6 (1 tiap huruf) |
 
 | Slot | Kata | Arti untuk guru | Jenis |
@@ -38,7 +38,7 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P017 (س 
 | 01 | طَمَعًا | ketamakan | Fokus |
 | 02 | صِبَغًا | pewarna/celupan (jamak) | Fokus |
 | 03 | كَتِفًا | bahu | Fokus |
-| 04 | وَرَقًا | daun/kertas | Fokus |
+| 04 | مُضَغًا | suapan/potongan makanan yang dikunyah | Fokus |
 | 05 | جَزَعًا | keluh kesah | Fokus |
 | 06 | قِطَعًا | potongan-potongan | Fokus |
 | 07 | فَزَعًا | ketakutan | Fokus |
@@ -49,10 +49,10 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P017 (س 
 | 12 | سِلَعًا | barang dagangan | Fokus |
 | 13 | شَبَعًا | rasa kenyang | Fokus |
 | 14 | رُقَعًا | tambalan/potongan kain | Fokus |
-| 15 | نَفَقًا | terowongan | Fokus |
+| 15 | دِبَغًا | bahan penyamak kulit (jamak) | Fokus |
 | 16 | جُرَعًا | tegukan/dosis | Fokus |
 | 17 | هَلَعًا | keluh kesah/panik | Fokus |
-| 18 | تَلَفًا | kerusakan | Fokus |
+| 18 | فَرَغًا | tercurahnya air | Fokus |
 | 19 | نَفَسًا | napas | Murojaah |
 | 20 | عَطَشًا | haus | Murojaah |
 | 21 | قَفَصًا | sangkar | Murojaah |
@@ -60,7 +60,7 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P017 (س 
 | 23 | غَلَطًا | kesalahan | Murojaah |
 | 24 | غِلَظًا | kekasaran/ketebalan | Murojaah |
 
-Catatan kata kurang lazim: صِبَغًا adalah jamak صِبْغَة (https://kalimmat.com/مصبغة); صَمَغًا masdar صَمِغَ menurut https://www.arabicterminology.com/content/صَمِغَ dan varian muḥarrak dalam https://www.ibnalarabi.com/books/qamus-muhit.php?id=6120; غِلَظًا masdar غَلُظَ menurut Lisan al-Arab (https://ablibrary.net/book_content/b/3495/449?lang=en). Perlu tashih ahli untuk pemilihan kata kurang lazim.
+Catatan kata kurang lazim: صِبَغًا adalah jamak صِبْغَة (https://kalimmat.com/مصبغة); صَمَغًا masdar صَمِغَ menurut https://www.arabicterminology.com/content/صَمِغَ dan varian muḥarrak dalam https://www.ibnalarabi.com/books/qamus-muhit.php?id=6120; غِلَظًا masdar غَلُظَ menurut Lisan al-Arab (https://ablibrary.net/book_content/b/3495/449?lang=en). Tambahan: مُضَغًا jamak مُضْغَة (https://www.arabicterminology.com/?book=All&search=مضغ); دِبَغًا jamak دِبْغَة menurut al-Mu'jam al-Wasit (https://www.arabicacademy.gov.eg/ar/search_engine/roots/دبغ); فَرَغًا masdar فَرَغَ (air tercurah) menurut al-Mu'jam al-Wasit (https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرغ). Perlu tashih ahli untuk pemilihan kata kurang lazim.
 
 ## Bahasa Arab — murojaah P016–P017
 
