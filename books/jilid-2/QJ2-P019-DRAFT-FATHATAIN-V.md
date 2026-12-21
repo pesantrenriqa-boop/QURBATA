@@ -1,12 +1,16 @@
 # QJ2-P019 — Fathatain V
 
-**Status:** DRAF PRODUKSI — BELUM FROZEN / BELUM SIAP CETAK  
+**Status:** DIBLOKIR — REVISI KOMPETENSI / JANGAN DIGUNAKAN UNTUK PRODUKSI  
 **Tanggal:** 22 Desember 2026  
 **Kode halaman:** QJ2-P019  
 **Fokus:** Fathatain pada kosakata yang mengandung ع غ ه و.  
 **Dasar operasional:** kelanjutan P018 Fathatain IV; Fathatain V (ع غ ه و) adalah usulan lanjutan dalam diskusi produksi 15 Desember 2026. Instruksi 22 Desember menghendaki kelanjutan sesuai urutan terbaru. Master Juli/Oktober belum selaras dengan urutan ini. Fokus P019, dialog, dan hadis masih usulan untuk konfirmasi pemilik akademik; tidak mengganti master atau halaman 1–18.
 
-## Tartil — 24 kosakata
+## Temuan koreksi 22 Desember 2026
+
+Pemilik akademik mengoreksi bahwa fathatain wajib langsung berada pada huruf fokus, bukan hanya bahwa huruf fokus muncul dalam kata. Dari 24 contoh lama hanya 4 berakhiran ع (وَجَعًا، هَلَعًا، جَزَعًا، فَزَعًا), 0 berakhiran غ, 0 berakhiran ه, dan 0 berakhiran و. Dengan demikian 20/24 gagal kriteria fokus. Data di bawah dipertahankan sebagai jejak draf ditolak, bukan materi peserta. Pengelompokan ع غ ه و adalah usulan sebelumnya, belum keputusan final. P018 tetap tidak berubah. Penyusunan ulang membutuhkan konfirmasi kelompok huruf P019 dan strategi untuk huruf yang kekurangan kosakata lazim tanpa sukun, mad, dan tasydid; jangan memaksakan contoh.
+
+## Tartil — 24 kosakata (DRAF LAMA DITOLAK)
 
 Urutan tiap baris dibaca dari kanan ke kiri (kolom pertama = kotak kanan). Delapan baris GRID-3, tanpa terjemahan pada bidang peserta.
 
