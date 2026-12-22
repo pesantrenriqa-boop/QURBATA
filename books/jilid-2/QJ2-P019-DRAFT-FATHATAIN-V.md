@@ -18,7 +18,7 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P018 meng
 | كَرَمًا | عَسَلًا | وَلَهًا |
 | فَلَكًا | نَغَمًا | عَمَلًا |
 | فَرَهًا | حُلُمًا | شَرَكًا |
-| جَشَعًا | سَلَفًا | حَنَقًا |
+| جَشَعًا | سَلَفًا | رَدَغًا |
 | وَلَعًا | خَلَفًا | غَرَقًا |
 
 ## Audit fokus dan leksikal (guru; tidak dicetak)
@@ -30,7 +30,7 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P018 meng
 | م | 5 |
 | ه | 4 |
 | و | 0 (belum ada kandidat sahih dalam batas materi) |
-| Murojaah ع ف ق | 6 (masing-masing 2) |
+| Murojaah ع غ ف ق | 6 (ع: 2, غ: 1, ف: 2, ق: 1) |
 
 | Slot | Kata | Arti untuk guru | Jenis |
 |---|---|---|---|
@@ -54,12 +54,12 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P018 meng
 | 18 | شَرَكًا | perangkap | Fokus |
 | 19 | جَشَعًا | ketamakan | Murojaah |
 | 20 | سَلَفًا | pendahulu | Murojaah |
-| 21 | حَنَقًا | amarah | Murojaah |
+| 21 | رَدَغًا | keadaan berlumpur | Murojaah |
 | 22 | وَلَعًا | kegemaran kuat | Murojaah |
 | 23 | خَلَفًا | penerus | Murojaah |
 | 24 | غَرَقًا | tenggelam | Murojaah |
 
-- Murojaah ع: جَشَعًا، وَلَعًا; ف: سَلَفًا، خَلَفًا; ق: حَنَقًا، غَرَقًا. Tidak satu pun menyalin daftar P018 yang aktif. غ belum mendapat kosakata murojaah baru yang terverifikasi; jangan mengklaim cakupan semua kompetensi P018.
+- Murojaah ع: جَشَعًا، وَلَعًا; غ: رَدَغًا; ف: سَلَفًا، خَلَفًا; ق: غَرَقًا. Seluruh empat huruf fokus P018 diulang dengan kosakata berbeda dari daftar aktif P018. رَدَغًا merupakan masdar رَدِغَ (keadaan tempat berlumpur), terverifikasi dalam al-Mu'jam al-Wasit (https://www.arabicacademy.gov.eg/ar/search_engine/roots/ردغ); kurang lazim dan perlu tashih ahli sebelum freeze.
 - و tidak dituntaskan dengan kata bersukun atau bertasydid seperti عَفْوًا، لَهْوًا، نَحْوًا، عَدُوًّا; penguasaan fathatain pada و tidak boleh dinyatakan lulus dari halaman ini.
 - Kata شَرَكًا bermakna perangkap (https://www.arabicterminology.com/?book=All&search=شرك); وَلَهًا dan فَرَهًا adalah masdar (https://sina.birzeit.edu/qabas/lemma/2020975300 dan https://sina.birzeit.edu/qabas/lemma/2020268400). Perlu tashih ahli untuk kelaziman dan penempatan materi.
 
