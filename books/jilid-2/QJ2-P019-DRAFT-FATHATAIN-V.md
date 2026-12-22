@@ -1,10 +1,10 @@
 # QJ2-P019 — Fathatain V
 
-**Status:** DRAF REVISI — AUDIT STRUKTURAL LULUS / CAKUPAN و TERTUNDA / BELUM SIAP CETAK  
-**Tanggal:** 22 Desember 2026  
+**Status:** DRAF REVISI — AUDIT STRUKTURAL LULUS / FOKUS ك ل م ه DISETUJUI / BELUM SIAP CETAK  
+**Tanggal:** 23 Desember 2026  
 **Kode halaman:** QJ2-P019  
-**Fokus:** fathatain langsung pada ك ل م ه و; kandidat و belum ditemukan dalam batas materi.  
-**Keputusan:** Keputusan pemilik akademik 22 Desember 2026: P018 ع غ ف ق; P019 ك ل م ه و. Halaman P015–P017 dipertahankan. Murojaah mengulang kompetensi, bukan menyalin daftar kata: gunakan kosakata berbeda. Fathatain langsung pada huruf fokus; tanpa mad, sukun, atau tasydid pada bidang Tartil. 24 slot, 8 baris GRID-3.
+**Fokus:** fathatain langsung pada ك ل م ه. Fathatain pada و ditunda sampai kompetensi sukun.  
+**Keputusan:** Keputusan pemilik akademik 22 Desember 2026: P018 ع غ ف ق; P019 semula ك ل م ه و. Revisi disetujui pemilik akademik 23 Desember 2026: fokus P019 ك ل م ه; و ditunda sampai materi sukun tanpa memaksakan kosakata di luar kompetensi. Halaman P015–P017 dipertahankan. Murojaah mengulang kompetensi, bukan menyalin daftar kata: gunakan kosakata berbeda. Fathatain langsung pada huruf fokus; tanpa mad, sukun, atau tasydid pada bidang Tartil. 24 slot, 8 baris GRID-3.
 
 ## Tartil — 24 kosakata
 
@@ -29,7 +29,7 @@ Baca kanan ke kiri. Baris 1–6 fokus; baris 7–8 murojaah kompetensi P018 meng
 | ل | 4 |
 | م | 5 |
 | ه | 4 |
-| و | 0 (belum ada kandidat sahih dalam batas materi) |
+| و | Di luar target P019 (ditunda sesuai persetujuan) |
 | Murojaah ع غ ف ق | 6 (ع: 2, غ: 1, ف: 2, ق: 1) |
 
 | Slot | Kata | Arti untuk guru | Jenis |
@@ -91,4 +91,4 @@ Potongan hadis, HR Muslim 1009: https://sunnah.com/muslim:1009. Tema tutur kata 
 - Audit otomatis: setiap slot berupa tiga huruf dengan dua harakat pendek, fathatain pada huruf terakhir dan alif penyangga ejaan; 24/24 unik per halaman, 48/48 unik antara P018 dan P019. Alif penyangga bukan pembelajaran mad; latihan dibaca sambung -an. Tidak ada sukun, tasydid, atau mad internal.
 - Pertahankan layout sebelumnya, A5 potret, Tartil dominan, Bahasa Arab di kanan, Tahfidz/Nidom di kiri, font Utsmani, nilai/tanggal/paraf, motto تعلّم اعمل علّم. Tidak mengubah P015–P017. File visual final belum ditemukan dan belum diuji cetak.
 - Tidak diklaim sebagai token Qurani tanpa Source-ID. Asesmen A–C lanjut, D–E ulang; BA, Tahfidz, Akhlak dinilai terpisah; tashih ahli, QR dan layout masih diperlukan.
-- Cakupan و dan keputusan dialog/hadis P019 masih menunggu persetujuan.
+- Penundaan و disetujui 23 Desember 2026. Keputusan dialog/hadis P019 masih menunggu persetujuan.
